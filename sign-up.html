@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Foodie</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./Style.css" />
+    <script defer src="user.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar flex between wapper">
+        <a href="index.html" class="logo">Foodie</a>
+      </nav>
+    </header>
+
+    <main class="wrapper">
+      <h2 class="text-center" style="margin-top:2rem;">Create your account</h2>
+      <form id="sign-up-form" class="auth-form">
+        <div class="input-group">
+          <label for="fullName">Full name</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" name="fullName" id="fullName" placeholder="Enter your name" autocomplete="name" required />
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="email">Email</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" name="email" id="email" placeholder="Enter email" autocomplete="email" required />
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="phone">Phone</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" name="phone" id="phone" placeholder="Enter phone" autocomplete="tel" />
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="address">Address</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="text" name="address" id="address" placeholder="Enter address" autocomplete="street-address" />
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" name="password" id="password" placeholder="Create password" autocomplete="new-password" minlength="6" required />
+            <button class="toggle-password" type="button" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+          </div>
+          <small class="hint">Use 6+ characters for a stronger password.</small>
+        </div>
+        <div class="form-error" role="alert"></div>
+        <button type="submit" class="btn" style="width:100%;">Sign Up</button>
+        <p class="para" style="margin-top: .8rem; text-align:center;">Already have an account? <a href="sign-in.html">Sign in</a></p>
+      </form>
+    </main>
+  </body>
+</html>
